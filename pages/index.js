@@ -1,0 +1,1 @@
+export default function Home(){return <div style={{color:'white'}}>Farc !!! Mind Mini App Working</div>}

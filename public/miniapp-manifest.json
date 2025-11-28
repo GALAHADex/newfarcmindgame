@@ -1,0 +1,18 @@
+{
+  "schema_version": "1",
+  "name": "Farc !!! Mind",
+  "description": "Fast-paced memory puzzle on Farcaster.",
+  "short_name": "FarcMind",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e0e0f",
+  "theme_color": "#8b4dff",
+  "categories": ["games"],
+  "icons": [
+    {
+      "src": "/icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
